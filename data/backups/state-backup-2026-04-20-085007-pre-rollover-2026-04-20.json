@@ -1,0 +1,418 @@
+﻿{
+    "changeLog":  [
+                      {
+                          "detail":  "Johann marked Dan as unavailable for week 21.",
+                          "title":  "Availability updated",
+                          "time":  "7 Apr, 10:05"
+                      },
+                      {
+                          "detail":  "Johann marked Marit as unavailable for week 21.",
+                          "title":  "Availability updated",
+                          "time":  "7 Apr, 10:05"
+                      },
+                      {
+                          "detail":  "Johann marked Gudrun as available for week 16.",
+                          "title":  "Availability updated",
+                          "time":  "13 Apr, 10:02"
+                      },
+                      {
+                          "detail":  "Johann changed 15 April 2026 from Johann to Gudrun.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:02"
+                      },
+                      {
+                          "detail":  "Johann changed 13 April 2026 from Sophie to Johann.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:02"
+                      },
+                      {
+                          "detail":  "Johann changed 24 April 2026 from Johann to Gudrun.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:02"
+                      },
+                      {
+                          "detail":  "Johann changed 22 April 2026 from Gudrun to Johann.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:02"
+                      },
+                      {
+                          "detail":  "Johann changed 13 April 2026 from Johann to Sophie.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:03"
+                      },
+                      {
+                          "detail":  "Johann changed 14 April 2026 from Veronika to Johann.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:03"
+                      },
+                      {
+                          "detail":  "Sophie marked Sophie as unavailable for week 17.",
+                          "title":  "Availability updated",
+                          "time":  "13 Apr, 10:11"
+                      },
+                      {
+                          "detail":  "Sophie marked Sophie as unavailable for week 19.",
+                          "title":  "Availability updated",
+                          "time":  "13 Apr, 10:11"
+                      },
+                      {
+                          "detail":  "Sophie and Marit swapped 7 July 2026 with 29 May 2026.",
+                          "title":  "Swap completed",
+                          "time":  "13 Apr, 10:13"
+                      },
+                      {
+                          "detail":  "Sophie changed 10 July 2026 from Marit to Sophie.",
+                          "title":  "Override applied",
+                          "time":  "13 Apr, 10:13"
+                      },
+                      {
+                          "detail":  "Johann marked Marit as available for week 18.",
+                          "title":  "Availability updated",
+                          "time":  "13 Apr, 10:15"
+                      },
+                      {
+                          "detail":  "Johann marked Marit as unavailable for week 18.",
+                          "title":  "Availability updated",
+                          "time":  "13 Apr, 10:15"
+                      },
+                      {
+                          "detail":  "Johann marked Marit as available for week 18.",
+                          "title":  "Availability updated",
+                          "time":  "13 Apr, 10:15"
+                      },
+                      {
+                          "detail":  "Johann randomized week 29 while keeping spacing rules in mind.",
+                          "title":  "Week randomized",
+                          "time":  "13 Apr, 12:41"
+                      },
+                      {
+                          "detail":  "Veronika and Aleksandra swapped 20 April 2026 with 17 April 2026.",
+                          "title":  "Swap completed",
+                          "time":  "14 Apr, 10:35"
+                      },
+                      {
+                          "detail":  "Veronika changed 17 April 2026 from Veronika to Aleksandra.",
+                          "title":  "Override applied",
+                          "time":  "14 Apr, 10:35"
+                      },
+                      {
+                          "detail":  "Veronika changed 23 April 2026 from Aleksandra to Veronika.",
+                          "title":  "Override applied",
+                          "time":  "14 Apr, 10:35"
+                      }
+                  ],
+    "assignments":  {
+                        "2026-04-16":  "marco-boella",
+                        "2026-06-26":  "sophie-dorn",
+                        "2026-06-05":  "gudrun-jona-arinbjarnardottir",
+                        "2026-05-11":  "aleksandra-volfova",
+                        "2026-05-21":  "johann-magnus-kjartansson",
+                        "2026-04-22":  "johann-magnus-kjartansson",
+                        "2026-07-03":  "dan-zohar",
+                        "2026-05-01":  "marco-boella",
+                        "2026-04-13":  "sophie-dorn",
+                        "2026-06-11":  "johann-magnus-kjartansson",
+                        "2026-06-01":  "marco-boella",
+                        "2026-07-17":  "marit-justine-haugen",
+                        "2026-05-15":  "sophie-dorn",
+                        "2026-05-25":  "marco-boella",
+                        "2026-07-02":  "marco-boella",
+                        "2026-05-13":  "johann-magnus-kjartansson",
+                        "2026-07-16":  "aleksandra-volfova",
+                        "2026-05-14":  "marco-boella",
+                        "2026-06-04":  "johann-magnus-kjartansson",
+                        "2026-05-07":  "gudrun-jona-arinbjarnardottir",
+                        "2026-07-10":  "sophie-dorn",
+                        "2026-07-08":  "marco-boella",
+                        "2026-06-15":  "marco-boella",
+                        "2026-04-17":  "aleksandra-volfova",
+                        "2026-06-18":  "dan-zohar",
+                        "2026-07-07":  "marit-justine-haugen",
+                        "2026-06-08":  "dan-zohar",
+                        "2026-04-28":  "veronika-scerbanovska",
+                        "2026-06-24":  "johann-magnus-kjartansson",
+                        "2026-05-28":  "aleksandra-volfova",
+                        "2026-04-21":  "marco-boella",
+                        "2026-04-20":  "aleksandra-volfova",
+                        "2026-06-30":  "johann-magnus-kjartansson",
+                        "2026-06-12":  "sophie-dorn",
+                        "2026-07-01":  "aleksandra-volfova",
+                        "2026-06-17":  "gudrun-jona-arinbjarnardottir",
+                        "2026-07-15":  "marco-boella",
+                        "2026-06-02":  "dan-zohar",
+                        "2026-05-26":  "dan-zohar",
+                        "2026-05-19":  "veronika-scerbanovska",
+                        "2026-05-29":  "sophie-dorn",
+                        "2026-06-23":  "dan-zohar",
+                        "2026-06-09":  "marit-justine-haugen",
+                        "2026-06-29":  "aleksandra-volfova",
+                        "2026-06-16":  "veronika-scerbanovska",
+                        "2026-04-14":  "johann-magnus-kjartansson",
+                        "2026-05-08":  "veronika-scerbanovska",
+                        "2026-05-06":  "johann-magnus-kjartansson",
+                        "2026-06-19":  "gudrun-jona-arinbjarnardottir",
+                        "2026-04-23":  "veronika-scerbanovska",
+                        "2026-05-20":  "sophie-dorn",
+                        "2026-07-13":  "veronika-scerbanovska",
+                        "2026-05-12":  "veronika-scerbanovska",
+                        "2026-05-18":  "aleksandra-volfova",
+                        "2026-06-03":  "veronika-scerbanovska",
+                        "2026-05-27":  "sophie-dorn",
+                        "2026-06-25":  "gudrun-jona-arinbjarnardottir",
+                        "2026-04-24":  "gudrun-jona-arinbjarnardottir",
+                        "2026-04-27":  "marit-justine-haugen",
+                        "2026-04-29":  "sophie-dorn",
+                        "2026-06-10":  "aleksandra-volfova",
+                        "2026-04-30":  "gudrun-jona-arinbjarnardottir",
+                        "2026-06-22":  "marit-justine-haugen",
+                        "2026-07-14":  "gudrun-jona-arinbjarnardottir",
+                        "2026-05-05":  "marco-boella",
+                        "2026-05-22":  "gudrun-jona-arinbjarnardottir",
+                        "2026-07-09":  "johann-magnus-kjartansson",
+                        "2026-07-06":  "aleksandra-volfova",
+                        "2026-05-04":  "aleksandra-volfova",
+                        "2026-04-15":  "gudrun-jona-arinbjarnardottir"
+                    },
+    "weekAssignmentBackups":  {
+                                  "2026-06-15":  {
+                                                     "2026-06-18":  "dan-zohar",
+                                                     "2026-06-19":  "gudrun-jona-arinbjarnardottir",
+                                                     "2026-06-15":  "marco-boella",
+                                                     "2026-06-16":  "veronika-scerbanovska",
+                                                     "2026-06-17":  "gudrun-jona-arinbjarnardottir"
+                                                 },
+                                  "2026-07-06":  {
+                                                     "2026-07-08":  "marco-boella",
+                                                     "2026-07-07":  "marit-justine-haugen",
+                                                     "2026-07-06":  "aleksandra-volfova",
+                                                     "2026-07-09":  "johann-magnus-kjartansson",
+                                                     "2026-07-10":  "sophie-dorn"
+                                                 },
+                                  "2026-04-13":  {
+                                                     "2026-04-17":  "aleksandra-volfova",
+                                                     "2026-04-13":  "sophie-dorn",
+                                                     "2026-04-16":  "marco-boella",
+                                                     "2026-04-14":  "johann-magnus-kjartansson",
+                                                     "2026-04-15":  "gudrun-jona-arinbjarnardottir"
+                                                 },
+                                  "2026-05-11":  {
+                                                     "2026-05-13":  "johann-magnus-kjartansson",
+                                                     "2026-05-14":  "marco-boella",
+                                                     "2026-05-15":  "sophie-dorn",
+                                                     "2026-05-12":  "veronika-scerbanovska",
+                                                     "2026-05-11":  "aleksandra-volfova"
+                                                 },
+                                  "2026-06-01":  {
+                                                     "2026-06-04":  "johann-magnus-kjartansson",
+                                                     "2026-06-02":  "dan-zohar",
+                                                     "2026-06-03":  "veronika-scerbanovska",
+                                                     "2026-06-05":  "gudrun-jona-arinbjarnardottir",
+                                                     "2026-06-01":  "marco-boella"
+                                                 },
+                                  "2026-05-25":  {
+                                                     "2026-05-26":  "dan-zohar",
+                                                     "2026-05-29":  "sophie-dorn",
+                                                     "2026-05-28":  "aleksandra-volfova",
+                                                     "2026-05-27":  "sophie-dorn",
+                                                     "2026-05-25":  "marco-boella"
+                                                 },
+                                  "2026-04-20":  {
+                                                     "2026-04-23":  "veronika-scerbanovska",
+                                                     "2026-04-20":  "aleksandra-volfova",
+                                                     "2026-04-24":  "gudrun-jona-arinbjarnardottir",
+                                                     "2026-04-21":  "marco-boella",
+                                                     "2026-04-22":  "johann-magnus-kjartansson"
+                                                 },
+                                  "2026-07-13":  {
+                                                     "2026-07-16":  "aleksandra-volfova",
+                                                     "2026-07-15":  "marco-boella",
+                                                     "2026-07-17":  "marit-justine-haugen",
+                                                     "2026-07-13":  "veronika-scerbanovska",
+                                                     "2026-07-14":  "gudrun-jona-arinbjarnardottir"
+                                                 },
+                                  "2026-06-29":  {
+                                                     "2026-06-29":  "aleksandra-volfova",
+                                                     "2026-07-01":  "aleksandra-volfova",
+                                                     "2026-06-30":  "johann-magnus-kjartansson",
+                                                     "2026-07-02":  "marco-boella",
+                                                     "2026-07-03":  "dan-zohar"
+                                                 },
+                                  "2026-05-04":  {
+                                                     "2026-05-06":  "johann-magnus-kjartansson",
+                                                     "2026-05-05":  "marco-boella",
+                                                     "2026-05-04":  "aleksandra-volfova",
+                                                     "2026-05-07":  "gudrun-jona-arinbjarnardottir",
+                                                     "2026-05-08":  "veronika-scerbanovska"
+                                                 },
+                                  "2026-06-08":  {
+                                                     "2026-06-10":  "aleksandra-volfova",
+                                                     "2026-06-08":  "dan-zohar",
+                                                     "2026-06-12":  "sophie-dorn",
+                                                     "2026-06-11":  "johann-magnus-kjartansson",
+                                                     "2026-06-09":  "marit-justine-haugen"
+                                                 },
+                                  "2026-06-22":  {
+                                                     "2026-06-25":  "gudrun-jona-arinbjarnardottir",
+                                                     "2026-06-22":  "marit-justine-haugen",
+                                                     "2026-06-26":  "sophie-dorn",
+                                                     "2026-06-23":  "dan-zohar",
+                                                     "2026-06-24":  "johann-magnus-kjartansson"
+                                                 },
+                                  "2026-05-18":  {
+                                                     "2026-05-18":  "aleksandra-volfova",
+                                                     "2026-05-21":  "johann-magnus-kjartansson",
+                                                     "2026-05-20":  "sophie-dorn",
+                                                     "2026-05-19":  "veronika-scerbanovska",
+                                                     "2026-05-22":  "gudrun-jona-arinbjarnardottir"
+                                                 },
+                                  "2026-04-27":  {
+                                                     "2026-04-30":  "gudrun-jona-arinbjarnardottir",
+                                                     "2026-04-27":  "marit-justine-haugen",
+                                                     "2026-04-28":  "veronika-scerbanovska",
+                                                     "2026-04-29":  "sophie-dorn",
+                                                     "2026-05-01":  "marco-boella"
+                                                 }
+                              },
+    "weekAvailability":  {
+                             "2026-06-15":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-07-06":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-04-13":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  false,
+                                                "dan-zohar":  false
+                                            },
+                             "2026-05-11":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  false,
+                                                "dan-zohar":  false
+                                            },
+                             "2026-06-01":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-05-25":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-04-20":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  false,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  false,
+                                                "dan-zohar":  false
+                                            },
+                             "2026-07-13":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-06-29":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-05-04":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  false,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  false,
+                                                "dan-zohar":  false
+                                            },
+                             "2026-06-08":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-06-22":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  true
+                                            },
+                             "2026-05-18":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  false,
+                                                "dan-zohar":  false
+                                            },
+                             "2026-04-27":  {
+                                                "johann-magnus-kjartansson":  true,
+                                                "gudrun-jona-arinbjarnardottir":  true,
+                                                "marco-boella":  true,
+                                                "aleksandra-volfova":  true,
+                                                "sophie-dorn":  true,
+                                                "veronika-scerbanovska":  true,
+                                                "marit-justine-haugen":  true,
+                                                "dan-zohar":  false
+                                            }
+                         }
+}

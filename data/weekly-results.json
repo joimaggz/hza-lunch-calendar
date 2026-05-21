@@ -1,0 +1,32 @@
+﻿{
+    "weekKey":  "2026-05-11",
+    "assignments":  [
+                        {
+                            "employeeId":  "dan-zohar",
+                            "date":  "2026-05-11"
+                        },
+                        {
+                            "employeeId":  "sophie-dorn",
+                            "date":  "2026-05-12"
+                        },
+                        {
+                            "employeeId":  "aleksandra-volfova",
+                            "date":  "2026-05-13"
+                        },
+                        {
+                            "employeeId":  "froya",
+                            "date":  "2026-05-14"
+                        },
+                        {
+                            "employeeId":  "froya",
+                            "date":  "2026-05-15"
+                        }
+                    ],
+    "tally":  {
+                  "sophie-dorn":  1,
+                  "dan-zohar":  1,
+                  "aleksandra-volfova":  1,
+                  "froya":  2
+              },
+    "capturedAt":  "2026-05-18T10:01:53"
+}

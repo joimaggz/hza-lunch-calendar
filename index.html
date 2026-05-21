@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HZA Lunch Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <main class="main-layout">
+      <section class="planner-panel planner-panel--week">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">This Week</p>
+            <h1>Lunch Calendar</h1>
+          </div>
+          <div class="section-actions">
+            <button id="resetWeekBtn" class="ghost-button" type="button">Refresh Week</button>
+          </div>
+        </div>
+        <div id="serverNotice" class="server-notice" hidden></div>
+        <div class="week-panel-body">
+          <aside class="week-availability week-availability--current">
+            <p class="week-availability-title">Available</p>
+            <div id="weekAvailabilityList" class="week-availability-list"></div>
+          </aside>
+          <div id="weekCalendar" class="week-calendar"></div>
+        </div>
+      </section>
+
+      <section class="planner-panel planner-panel--range">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Next 3 Months</p>
+            <h2>Long-Term Plan</h2>
+          </div>
+        </div>
+
+        <div class="legend-row">
+          <div class="legend-chip">Choose a name and press override to reassign that day</div>
+          <div class="legend-chip">Use swap to exchange dates between two people</div>
+        </div>
+
+        <div id="rangeCalendar" class="range-calendar"></div>
+      </section>
+    </main>
+
+    <aside class="side-pane">
+      <div class="today-card">
+        <p class="eyebrow">Today</p>
+        <div id="todayCardContent"></div>
+      </div>
+
+      <div class="log-card">
+        <div class="log-head">
+          <p class="eyebrow">Change Log</p>
+          <button id="clearLogBtn" class="text-button" type="button">Clear</button>
+        </div>
+        <div id="changeLog" class="change-log"></div>
+      </div>
+
+      <div class="identity-card">
+        <p class="eyebrow">Current User</p>
+        <div id="currentUserLabel" class="current-user-label"></div>
+        <button id="changeUserBtn" class="ghost-button ghost-button--full" type="button">You are XXX - Change user</button>
+        <button id="backupNowBtn" class="ghost-button ghost-button--full" type="button" hidden>Create backup now</button>
+      </div>
+    </aside>
+  </div>
+
+  <dialog id="userDialog" class="modal">
+    <form method="dialog" class="modal-card" id="userForm">
+      <div>
+        <p class="eyebrow">Welcome</p>
+        <h3>Who are you?</h3>
+        <p class="modal-copy">This is saved only in this browser on this computer.</p>
+      </div>
+      <label class="field">
+        <span>Select your name</span>
+        <select id="userSelect"></select>
+      </label>
+      <menu class="modal-actions">
+        <button class="primary-button" id="saveUserBtn" value="default" type="submit">Save User</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <dialog id="swapDialog" class="modal">
+    <form method="dialog" class="modal-card" id="swapForm">
+      <div>
+        <p class="eyebrow">Swap Duty</p>
+        <h3>Swap lunch dates</h3>
+        <p id="swapDialogText" class="modal-copy"></p>
+      </div>
+      <label class="field">
+        <span>Swap with</span>
+        <select id="swapPersonSelect"></select>
+      </label>
+      <label class="field">
+        <span>Date to receive</span>
+        <select id="swapDateSelect"></select>
+      </label>
+      <menu class="modal-actions">
+        <button class="ghost-button" type="button" id="cancelSwapBtn">Cancel</button>
+        <button class="primary-button" type="submit">Confirm Swap</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>

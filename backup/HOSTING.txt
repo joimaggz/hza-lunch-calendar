@@ -1,0 +1,26 @@
+HZA Lunch Calendar - Local hosting
+
+Files:
+- index.html, styles.css, app.js = frontend
+- server.ps1 = local shared server
+- start-server.bat = easiest way to start it
+
+Recommended server PC setup:
+1. Copy the whole folder to the server PC, for example C:\Lunsjkalender
+2. Open PowerShell as Administrator once
+3. Run:
+   netsh advfirewall firewall add rule name="HZA Lunch Calendar 3000" dir=in action=allow protocol=TCP localport=3000
+4. Start the app by double-clicking start-server.bat
+5. In the PowerShell window, look for the line that starts with:
+   Network: http://...
+6. Open that address from other office PCs
+
+Notes:
+- Everyone shares the same schedule and the same change log
+- "Who are you?" is still stored separately in each person's browser
+- Shared data is saved in:
+  C:\Lunsjkalender\data\state.json
+
+Optional:
+- Put a shortcut to start-server.bat in the Windows Startup folder on the server PC
+- Or create a scheduled task that runs start-server.bat at logon

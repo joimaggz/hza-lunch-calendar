@@ -1,0 +1,5 @@
+node_modules/
+*.log
+data/server.log
+data-test*/
+.env
